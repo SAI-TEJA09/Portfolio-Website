@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Namburi Teja — Digital Marketing Specialist skilled in SEO, SEM, Amazon Ads, E-commerce Product Listings, and Data Analysis.">
+  <title>Namburi Teja | Digital Marketing Portfolio</title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#hero" class="logo" aria-label="Namburi Teja Home">
+        <span class="logo-mark">NT</span>
+        <span class="logo-text">Namburi <span class="accent-text">Teja</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#timeline" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Header LinkedIn Profile Link -->
+        <a
+          href="https://www.linkedin.com/in/namburiteja"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-social-btn"
+          aria-label="Visit Namburi Teja on LinkedIn"
+          title="LinkedIn Profile"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+
+        <!-- Dark / Light Theme Switch -->
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle dark/light theme"
+        >
+          <!-- Sun icon (shown in dark mode to switch to light) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon icon (shown in light mode to switch to dark) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="hero section" id="hero">
+      <!-- Floating Ambient Hero Particles -->
+      <div class="hero-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content fade-in">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Namburi Teja</h1>
+          <p class="hero-role" aria-live="polite">
+            <span id="typed-role">Digital Marketing Specialist</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-intro">
+            a passionate Digital Marketing enthusiast with a strong interest in SEO, Social Media Marketing, Content Marketing, and E-commerce. I enjoy exploring creative marketing strategies, improving online visibility, and helping brands grow digitally. <!--I'm always eager to learn new technologies, gain practical experience, and turn innovative ideas into impactful results.-->
+          </p>
+          <div class="hero-buttons">
+            <!-- Make sure your PDF resume is saved as files/resume.pdf -->
+            <a href="files/resume.pdf" class="btn btn-primary" download="Namburi_Teja_Resume.pdf">
+              Download Resume
+            </a>
+            <a href="#projects" class="btn btn-outline">
+              View My Work
+            </a>
+          </div>
+
+          <!-- Circular Social Links matching Hero design -->
+          <div class="hero-socials" aria-label="Social Links">
+            <a
+              href="https://www.linkedin.com/in/namburiteja"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero-social-icon"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a
+              href="mailto:namburiteja2003@gmail.com"
+              class="hero-social-icon"
+              aria-label="Send Email"
+              title="namburiteja2003@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+            <a
+              href="#contact"
+              class="hero-social-icon"
+              aria-label="Hire Me or Contact Form"
+              title="Contact Form"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cutout Portrait with White Outline & Soft Ambient Glow -->
+        <div class="hero-photo-wrap fade-in">
+          <div class="photo-glow" aria-hidden="true"></div>
+          <img
+            src="images/profile-cutout.png"
+            alt="Namburi Teja, Digital Marketing Specialist"
+            class="hero-cutout-photo"
+            width="630"
+            height="780"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ABOUT ME SECTION ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card fade-in">
+            <h3>Education, Focus &amp; Career Goals</h3>
+            <p>
+              I am a results-driven <strong>BBA (Digital Marketing)</strong> student at <strong>Aditya University (2024 – 2027)</strong>, seeking opportunities in Digital Marketing, E-Commerce, and Business Operations.
+            </p>
+            <p>
+              I have hands-on experience managing e-commerce marketplace activities across <strong>Amazon, Flipkart, and Meesho</strong>, including creating and optimizing <strong>30+ Amazon product listings</strong> through keyword research and competitor analysis to improve product discoverability and organic ranking, alongside managing live <strong>Amazon Sponsored Products</strong> PPC campaigns.
+            </p>
+            <p>
+              My goal is to contribute to online brand growth, measurable sales performance, and efficient business operations while continuously expanding my expertise in data-driven marketing.
+            </p>
+
+            <div class="about-meta">
+              <div class="meta-item">
+                <span class="meta-label">Languages</span>
+                <span class="meta-value">English (Fluent) &bull; Telugu (Native)</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Marketplaces</span>
+                <span class="meta-value">Amazon &bull; Flipkart &bull; Meesho</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Card (from Resume) -->
+          <div class="card about-card fade-in">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>AI-Powered Marketer</strong>
+                  <span>Semrush Academy</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Fundamentals of Digital Marketing</strong>
+                  <span>Google Digital Garage</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Google Ads for Beginners</strong>
+                  <span>Coursera</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Introduction to Amazon Ads Foundations</strong>
+                  <span>Amazon Ads</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Website Analytics and Performance Tracking</strong>
+                  <span>Google Analytics</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS SECTION ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">Core Competencies</span>
+          <h2 class="section-title">Skills &amp; Tools</h2>
+          <p class="section-subtitle">Practical tools and disciplines I use across SEO, paid advertising, e-commerce operations, and content creation.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1 -->
+          <article class="card skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <h3>SEO &amp; Keyword Research</h3>
+            <p>Finding high-intent search terms, optimizing on-page content, and improving organic discoverability.</p>
+            <div class="tag-list">
+              <span class="tag">SEO</span>
+              <span class="tag">Keyword Research</span>
+              <span class="tag">Google Keyword Planner</span>
+              <span class="tag">Google Search Console</span>
+            </div>
+          </article>
+
+          <!-- Skill Card 2 -->
+          <article class="card skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <h3>E-Commerce &amp; Product Listing</h3>
+            <p>End-to-end catalog setup, SEO titles, bullet points, backend keywords, and marketplace management.</p>
+            <div class="tag-list">
+              <span class="tag">Amazon Seller Central</span>
+              <span class="tag">Flipkart &amp; Meesho</span>
+              <span class="tag">Helium 10</span>
+              <span class="tag">Account Management</span>
+            </div>
+          </article>
+
+          <!-- Skill Card 3 -->
+          <article class="card skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="20" x2="12" y2="10"></line>
+                <line x1="18" y1="20" x2="18" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="16"></line>
+              </svg>
+            </div>
+            <h3>SEM &amp; Paid Advertising</h3>
+            <p>Managing Sponsored Products campaigns, bid strategies, and analyzing ACOS, ROAS, CTR, and CPC.</p>
+            <div class="tag-list">
+              <span class="tag">Amazon Ads (PPC)</span>
+              <span class="tag">SEM</span>
+              <span class="tag">Google Ads</span>
+              <span class="tag">Meta Ads</span>
+            </div>
+          </article>
+
+          <!-- Skill Card 4 -->
+          <article class="card skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3>Research &amp; Data Analysis</h3>
+            <p>Tracking performance metrics, evaluating competitor positioning, and turning data into actionable insights.</p>
+            <div class="tag-list">
+              <span class="tag">Competitor Analysis</span>
+              <span class="tag">Market Research</span>
+              <span class="tag">MS Excel</span>
+              <span class="tag">Google Analytics</span>
+            </div>
+          </article>
+
+          <!-- Skill Card 5 -->
+          <article class="card skill-card fade-in">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+              </svg>
+            </div>
+            <h3>Content &amp; Creative Design</h3>
+            <p>Designing promotional posters, social media creatives, email campaigns, and web content.</p>
+            <div class="tag-list">
+              <span class="tag">Canva</span>
+              <span class="tag">WordPress</span>
+              <span class="tag">Email Marketing</span>
+              <span class="tag">Social Media</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS SECTION ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">Selected Work &amp; Case Studies</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Click any project card or button to automatically open the complete case study, performance tables, and live marketplace links.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: Amazon PPC Campaign Management -->
+          <article class="card project-card fade-in" data-project="amazon-ppc" id="project-amazon-ppc">
+            <button type="button" class="project-thumb-btn" data-open-project="amazon-ppc" aria-label="Open Amazon PPC Campaign Management case study">
+              <img
+                src="images/project-ppc.svg"
+                alt="Amazon PPC Campaign Management Dashboard showing 91.84 lakh impressions, 1.14 lakh clicks, Rs 2.41 lakh sales, and 1.70X ROAS"
+                class="project-image"
+                width="640"
+                height="360"
+              >
+            </button>
+            <div class="project-body">
+              <div class="project-meta">Case Study &bull; Jan 2024 – Oct 2026</div>
+              <h3>
+                <button type="button" class="project-title-btn" data-open-project="amazon-ppc">
+                  Amazon PPC Campaign Management &amp; Product-Level Optimization
+                </button>
+              </h3>
+              <p class="project-desc">
+                Managed and analyzed a live Amazon India Sponsored Products (Automatic Targeting) campaign ("FOOD PRODUCTS") with a ₹200 daily budget—generating 91.84L impressions, 1.14L clicks, 1,128 orders, and ₹2.41L in attributed sales at 1.70X ROAS.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Amazon Ads</span>
+                <span class="tag">Seller Central</span>
+                <span class="tag">ACOS &amp; ROAS</span>
+                <span class="tag">Placement Analysis</span>
+                <span class="tag">MS Excel</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn btn-primary btn-sm" data-open-project="amazon-ppc">
+                  View Case Study
+                </button>
+                <button type="button" class="btn btn-outline btn-sm" data-open-project="amazon-ppc" data-focus-tab="metrics">
+                  Placement &amp; KPIs
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: E-Commerce Product Listing & Marketplace -->
+          <article class="card project-card fade-in" data-project="ecommerce-listings" id="project-ecommerce-listings">
+            <button type="button" class="project-thumb-btn" data-open-project="ecommerce-listings" aria-label="Open E-Commerce Product Listing and Marketplace case study">
+              <img
+                src="images/project-listings.svg"
+                alt="E-Commerce Product Listing and Marketplace Optimization preview showing 25+ Amazon and Flipkart listings and 7-step Seller Central workflow"
+                class="project-image"
+                width="640"
+                height="360"
+              >
+            </button>
+            <div class="project-body">
+              <div class="project-meta">E-Commerce SEO &bull; 25 Documented / 30+ Total Listings</div>
+              <h3>
+                <button type="button" class="project-title-btn" data-open-project="ecommerce-listings">
+                  E-Commerce Product Listing &amp; Marketplace (Amazon &amp; Flipkart)
+                </button>
+              </h3>
+              <p class="project-desc">
+                Created and SEO-optimized 25+ documented grocery, millet, herbal powder, and pooja product listings (30+ total on Amazon) with keyword-rich titles, bullet points, backend search terms, and compliance setup.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Helium 10</span>
+                <span class="tag">Keyword Planner</span>
+                <span class="tag">Canva</span>
+                <span class="tag">ChatGPT</span>
+                <span class="tag">MS Excel</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn btn-primary btn-sm" data-open-project="ecommerce-listings">
+                  View Project &amp; 25 Links
+                </button>
+                <a href="https://www.amazon.in/dp/B0H8PX99H9" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  Live Amazon Listing
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Competitor & Brand Analysis (boAt vs Noise vs Boult) -->
+          <article class="card project-card fade-in" data-project="competitor-analysis" id="project-competitor-analysis">
+            <button type="button" class="project-thumb-btn" data-open-project="competitor-analysis" aria-label="Open boAt vs Noise vs Boult Competitor and Brand Analysis case study">
+              <img
+                src="images/project-competitor.svg"
+                alt="Competitor and Brand Analysis comparing boAt, Noise, and Boult across social reach, Amazon reviews, and best-selling products"
+                class="project-image"
+                width="640"
+                height="360"
+              >
+            </button>
+            <div class="project-body">
+              <div class="project-meta">Brand &amp; Market Research &bull; 3 Indian D2C Brands</div>
+              <h3>
+                <button type="button" class="project-title-btn" data-open-project="competitor-analysis">
+                  Competitor &amp; Brand Analysis: boAt vs Noise vs Boult
+                </button>
+              </h3>
+              <p class="project-desc">
+                Comparative digital marketing study across product portfolios, pricing tiers, target audiences, SEO keywords, social media reach, ad campaigns, and Amazon &amp; Flipkart marketplace performance.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Competitor Analysis</span>
+                <span class="tag">SEO Keywords</span>
+                <span class="tag">E-Commerce</span>
+                <span class="tag">Social Media</span>
+                <span class="tag">Pricing Strategy</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="btn btn-primary btn-sm" data-open-project="competitor-analysis">
+                  View Full Comparison
+                </button>
+                <button type="button" class="btn btn-outline btn-sm" data-open-project="competitor-analysis" data-focus-tab="metrics">
+                  Digital &amp; Marketplace Data
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. EDUCATION & EXPERIENCE TIMELINE ==================== -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Education &amp; Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Experience 1 -->
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge badge-exp">Internship</span>
+                <span class="timeline-date">Apr 2026 – Jun 2026</span>
+              </div>
+              <h3>Digital Marketing Intern — Skill Dzire Technologies Pvt. Ltd.</h3>
+              <p class="timeline-sub">Remote Internship</p>
+              <ul>
+                <li>Gained practical experience in data-driven SEO, Content Marketing, Keyword Research, SEM, and Social Media Marketing through hands-on projects.</li>
+                <li>Performed keyword research and competitor analysis using Google Keyword Planner to identify high-search-volume keywords for SEO and paid campaigns.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge badge-exp">Internship</span>
+                <span class="timeline-date">Jan 2026 – Mar 2026</span>
+              </div>
+              <h3>Digital Marketing Intern — ByteHearts Pvt. Ltd.</h3>
+              <p class="timeline-sub">Remote Internship</p>
+              <ul>
+                <li>Conducted competitor analysis, market research, and audience trend analysis to identify digital marketing opportunities and support data-driven campaign strategy.</li>
+                <li>Designed 10+ promotional posters and social media creatives using Canva to strengthen brand visibility and engagement.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Volunteer -->
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge badge-vol">Community Volunteer</span>
+                <span class="timeline-date">Outreach Initiative</span>
+              </div>
+              <h3>Community Service Volunteer — Health and Hygiene Initiative</h3>
+              <ul>
+                <li>Planned and led interactive health and hygiene awareness sessions for students at nearby schools.</li>
+                <li>Coordinated distribution of health kits to 20+ students in partnership with school administrators.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education 1 -->
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge badge-edu">Education</span>
+                <span class="timeline-date">2024 – 2027</span>
+              </div>
+              <h3>Bachelor of Business Administration (BBA)</h3>
+              <p class="timeline-sub">Aditya University &bull; Specialization: Digital Marketing</p>
+            </div>
+          </div>
+
+          <!-- Education 2 -->
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge badge-edu">Education</span>
+                <span class="timeline-date">2023 – 2024</span>
+              </div>
+              <h3>Intermediate (CEC)</h3>
+              <p class="timeline-sub">Z P H High School</p>
+            </div>
+          </div>
+
+          <!-- Education 3 -->
+          <div class="timeline-item fade-in">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge badge-edu">Education</span>
+                <span class="timeline-date">2019 – 2020</span>
+              </div>
+              <h3>SSC Board</h3>
+              <p class="timeline-sub">Narayana E-Techno School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT SECTION ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Open to Digital Marketing, E-Commerce Operations, and Performance Marketing opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Info & Social Links -->
+          <div class="card contact-info fade-in">
+            <h3>Contact Details</h3>
+            <p>Feel free to reach out via email or connect with me on LinkedIn.</p>
+
+            <div class="contact-links">
+              <a href="mailto:namburiteja2003@gmail.com" class="contact-link-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">namburiteja2003@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/namburiteja" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/namburiteja</span>
+                </div>
+              </a>
+
+              <!-- Optional: Uncomment and replace the URL below when you create your GitHub profile
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/your-username</span>
+                </div>
+              </a>
+              -->
+            </div>
+          </div>
+
+          <!-- Contact Form (validates inputs and opens visitor's email app) -->
+          <form class="card contact-form fade-in" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+              <span class="error-message" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+              <span class="error-message" id="email-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="e.g., Digital Marketing Opportunity" required>
+              <span class="error-message" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="error-message" id="message-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose in Email App
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 8. FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Namburi Teja. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:namburiteja2003@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/namburiteja" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="files/resume.pdf" download="Namburi_Teja_Resume.pdf">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+  <!-- Automatically shows full project details when any project is clicked -->
+  <div class="modal-overlay" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag" id="modal-tag">Case Study</span>
+          <h2 id="modal-title">Project Title</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Populated automatically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Mouse Cursor Animation Elements (hidden on touch/reduced-motion) -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
