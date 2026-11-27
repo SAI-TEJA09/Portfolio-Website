@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#bg3)"/>
+  <rect x="24" y="24" width="592" height="312" rx="18" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+
+  <text x="48" y="62" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">COMPETITOR &amp; BRAND ANALYSIS</text>
+  <text x="48" y="92" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">boAt vs Noise vs Boult</text>
+
+  <!-- boAt Card -->
+  <rect x="48" y="116" width="170" height="194" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="66" y="148" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">boAt</text>
+  <text x="66" y="174" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">IG: 1M  •  YT: 235K</text>
+  <text x="66" y="202" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">10L+ Amz Reviews</text>
+  <text x="66" y="228" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="12">Best: Airdopes 141</text>
+  <text x="66" y="254" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Entry: ₹999 – ₹1,499</text>
+  <text x="66" y="286" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">“Plug Into Nirvana”</text>
+
+  <!-- Noise Card -->
+  <rect x="235" y="116" width="170" height="194" rx="12" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="253" y="148" fill="#818CF8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Noise</text>
+  <text x="253" y="174" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">IG: 912K  •  YT: 109K</text>
+  <text x="253" y="202" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">5L+ Amz Reviews</text>
+  <text x="253" y="228" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="12">ColorFit Pulse 2 Max</text>
+  <text x="253" y="254" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Entry: ₹999 – ₹1,499</text>
+  <text x="253" y="286" fill="#818CF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">“Make Noise”</text>
+
+  <!-- Boult Card -->
+  <rect x="422" y="116" width="170" height="194" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="440" y="148" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Boult</text>
+  <text x="440" y="174" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">IG: 255K  •  YT: 19.7K</text>
+  <text x="440" y="202" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">3L+ Amz Reviews</text>
+  <text x="440" y="228" fill="#F1F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="12">Best: Boult Z20</text>
+  <text x="440" y="254" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Entry: ₹799 – ₹1,299</text>
+  <text x="440" y="286" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">“Sound Without Limits”</text>
+</svg>
